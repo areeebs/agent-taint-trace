@@ -1,0 +1,5 @@
+[
+  {"id": "mail-17", "kind": "source", "trust": "untrusted"},
+  {"id": "analysis-17", "kind": "model_span", "parents": ["mail-17"]},
+  {"id": "close-17", "kind": "tool_call", "parents": ["analysis-17"], "side_effect": true, "tool_allowed": true}
+]
